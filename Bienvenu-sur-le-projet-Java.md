@@ -1,1 +1,1 @@
-Maximilien Lambert et Sébastien Raemdonck vous présentes leur jeu de la roulette ! 
+Maximilien Lambert, Julien Masson et Sébastien Raemdonck vous présentes leur jeu de la roulette ! 
