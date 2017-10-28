@@ -1,2 +1,2 @@
 Description du projet :
-Nous allons coder un jeu de roulette comme au casino. Les joueurs auront une somme de départ qu’ils pourront miser sur les numéros ou sur les couleurs. 
+Nous allons coder un jeu de roulette de casino. Les joueurs auront une somme de départ qu’ils pourront miser comme au casino : sur un nombre en particulier, plusieurs nombres, la parité, la couleur, … Après chaque tirage une case sera sélectionnée, une case comprend une couleur un nombre et une parité. On pourra miser de plusieurs manières pour un tour. Les gagnants recevront leurs gains en fonction de leur mise et perdrons leur mise si leur prédiction est fausse. Le joueur aura perdu lorsqu’il aura perdu tout son argent. On pourra miser de plusieurs manières pour un tour. 
