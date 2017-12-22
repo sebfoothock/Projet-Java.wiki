@@ -1,9 +1,7 @@
 ### Description du projet
 
 
-Notre idée de base pour notre projet était de faire une simple interface de jeu 
-	de roulette avec plusieurs case qui renvoyer un nombre dans un Array pour le 
-	comparé à un nombre random et enfin dire si le joueur avait gagné ou non. 
+Notre idée de base pour notre projet était que les joueurs auront une somme de départ qu’ils pourront miser comme au casino : sur un nombre en particulier, sur un intervalle, la parité, la couleur ou la colonne. Après chaque tirage une case sera sélectionnée. Une case comprend une couleur un nombre, une parité et est compris dans une intervalle et une colonne. Les gagnants recevront leurs gains en fonction de leur mise et perdrons leur mise si leur prédiction est fausse. 
 
 Après avoir reproduit un plateau de jeu de roulette avec toutes les sortes de 
 	paris possible nous avons décidé d’ajouter des compteurs qui indiquait, en 
