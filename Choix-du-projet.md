@@ -5,7 +5,7 @@ Notre idée de base pour notre projet était de faire une simple interface de je
 	de roulette avec plusieurs case qui renvoyer un nombre dans un Array pour le 
 	comparé à un nombre random et enfin dire si le joueur avait gagné ou non. 
 
-	Après avoir reproduit un plateau de jeu de roulette avec toutes les sortes de 
+Après avoir reproduit un plateau de jeu de roulette avec toutes les sortes de 
 	paris possible nous avons décidé d’ajouter des compteurs qui indiquait, en 
 	plus du total que le joueur avait, l’argent total qu’il avait gagné/perdu, 
 	le nombre partie gagné et perdue et enfin la balance de gain/perte. Après avoir 
